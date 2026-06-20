@@ -1,0 +1,33 @@
+.section {
+  padding: 1rem 0;
+
+  &__container {
+    padding: 2rem 2rem 3.8rem;
+    border-radius: 1.4rem;
+    --clr-dark-bgd-gradient: hsla(261, 9%, 32%, 0.8);
+    background-image: radial-gradient(
+        ellipse at 70% 10%,
+        #ffffff2e 0%,
+        transparent 55%
+      ),
+      linear-gradient(
+        180deg,
+        #e8bb84 0%,
+        #dfae84 18%,
+        #cb9988 42%,
+        #9d7d87 70%,
+        var(--clr-dark-bgd-gradient) 100%
+      );
+
+    &--light {
+      --clr-dark-bgd-gradient: hsla(261, 9%, 32%, 0.3);
+    }
+  }
+
+  &__title {
+    font-size: 1.8rem;
+    &--no-bottom {
+      margin-bottom: 0;
+    }
+  }
+}

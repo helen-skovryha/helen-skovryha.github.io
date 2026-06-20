@@ -1,0 +1,45 @@
+.link {
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+  text-indent: initial;
+  color: hsl(var(--clr-link), 0.7);
+
+  will-change: transform;
+  transition: color 0.2s ease-in;
+  @media screen and (min-width: $bp-tablet) {
+    text-indent: 1.4rem;
+  }
+
+  &:hover,
+  &:active,
+  &:focus-visible {
+    color: hsl(var(--clr-text));
+  }
+  &--header {
+    color: hsl(var(--clr-text), 0.7);
+    text-indent: initial;
+    transform: scale(1);
+    transition: transform 0.2s ease-in, color 0.2s ease-in;
+
+    &:hover,
+    &:active,
+    &:focus-visible {
+      transform: scale(1.01);
+    }
+  }
+  &--contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    fill: hsl(var(--clr-link));
+    font-size: 0.9rem;
+
+    @media screen and (min-width: $bp-mobile) {
+      font-size: 1rem;
+    }
+    @media screen and (min-width: $bp-mobile-large) {
+      font-size: inherit;
+    }
+  }
+}

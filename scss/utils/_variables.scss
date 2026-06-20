@@ -1,0 +1,15 @@
+:root {
+  --clr-link: 40, 100%, 91%;
+  --clr-link-hover: 30, 100%, 98%;
+  --clr-title: 19, 26%, 22%;
+  --clr-text: 18, 14%, 23%;
+  --clr-background: 38, 44%, 95%;
+}
+
+$bp-mobile: 480px;
+$bp-mobile-large: 540px;
+$bp-tablet: 768px;
+$bp-large-tablet: 920px;
+$bp-laptop: 1080px;
+$bp-desktop: 1280px;
+$bp-large: 1440px;
